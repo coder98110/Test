@@ -1,0 +1,2947 @@
+{
+  "format": 1,
+  "revision": 9,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "00c54798-9ffd-434f-99f5-8832e77ea576",
+      "number": "00001",
+      "name": "サンプル 太郎",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "167a88b7-2d33-4b30-a480-be011389fd7b",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "a8b2ff90-09f5-4130-989b-da87653ab0a0",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "0a50a0ec-599b-41cf-8496-583d5f0157b6",
+      "number": "00002",
+      "name": "サンプル学生 02",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "18333979-ed2d-4410-bfef-6a2a6cf435e4",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "37463a34-fe67-446d-a733-31f9b37486e3",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e",
+      "number": "00003",
+      "name": "サンプル学生 03",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "6f2cf261-952b-480f-885e-8bc446f737a7",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "2ffc587c-a136-4125-8736-223931ae2b67",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "194ac366-053a-4ff4-9f32-4bcb0db15ca2",
+      "number": "00004",
+      "name": "サンプル学生 04",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "a06939f4-c2b7-47ab-ac96-b90b36cae216",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "5cc01a68-04e3-4f49-92dd-1f50aa970530",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "03d00035-711b-4e6b-8d71-91e36f19f053",
+      "number": "00005",
+      "name": "サンプル学生 05",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ed13d8de-bd8e-44fe-adb1-958e8b0b13bd",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "6450ac67-f383-420a-b738-3b18b558598d",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "d7a8aa66-e368-4f3b-b10d-6142090a724f",
+      "number": "00006",
+      "name": "サンプル学生 06",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "299d4dd2-ec30-4ffc-af60-ab2c2c675090",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "f0a92f04-b992-46be-8852-7720f14fe37d",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "17d0739a-b031-4fc4-819a-9ca37b47bf3c",
+      "number": "00007",
+      "name": "サンプル学生 07",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "65729b7d-b29d-423f-8d64-83eac1a009d6",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "1a57b895-9c0c-48f3-a745-12a8cf37914f",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "fb84244f-ada6-422f-8018-7ed555eaaaf0",
+      "number": "00008",
+      "name": "サンプル学生 08",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "20c231ff-e657-4115-9790-764f9d32dfab",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "45513191-2f4d-4bec-a8f2-5f587f3b78a7",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "e5919a30-48b4-4c48-8192-c6d1273d07b7",
+      "number": "00009",
+      "name": "サンプル学生 09",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "d54efc6c-9632-4c54-9056-24fc1b894604",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "1dd69286-8f15-4b58-b232-a4c1aafe7426",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "e37d9338-3235-40ba-a735-4795101005db",
+      "number": "00010",
+      "name": "サンプル学生 10",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "ae9cdb11-6b66-4e73-b2e3-c2d25ee3c423",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "3453f049-4c10-44d0-b04c-8e43e2596d93",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "58f2ea23-dffe-4796-a3d3-9f108b3e4393",
+      "number": "00011",
+      "name": "サンプル学生 11",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "e410cee6-2df8-49d4-8a72-1809b7bae23d",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "b9bad028-3fd9-4cca-bd00-2bd271c714c9",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9",
+      "number": "00012",
+      "name": "サンプル学生 12",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "034eb9fe-cf34-4787-856d-d2a169bb91eb",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "4c507b69-08a5-40d4-a919-e76649e91bce",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "da005f3d-65c3-4b83-911c-1fb16e120e07",
+      "number": "00013",
+      "name": "サンプル学生 13",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "c761b46a-8461-4c4b-9cb8-22a7424b20d2",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "c08abc17-f7c8-40a2-afdf-7ec281392c99",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "668bb31d-c960-4aee-97ee-e226c0343c79",
+      "number": "00014",
+      "name": "サンプル学生 14",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "046f7955-e9f6-425f-9159-2b979b1ebb24",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "61cc02ca-b526-47bc-a02a-60b48931f795",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "f6629789-5b10-4555-b3f2-6da4aca1d6e4",
+      "number": "00015",
+      "name": "サンプル学生 15",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "4c91e909-3fcd-42d1-af53-9246177786a7",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "01c2d669-6d16-424e-8794-347f75a30ec8",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "c92f44ec-7d16-43ad-b036-6fca61f8f45a",
+      "number": "00016",
+      "name": "サンプル学生 16",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "9d221653-4ce4-49c0-8a1c-0ae11c0a532d",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "3dbb0931-27ec-431e-bbeb-0175c24e3efe",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "5f59713a-cc83-4d0d-924b-c1e7e01f3413",
+      "number": "00017",
+      "name": "サンプル学生 17",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "51a76979-71cd-41c8-aa05-72ac4131ebcd",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "fe173732-8199-4390-a112-937275d4fcbd",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "030e5fe8-ed90-42cc-b6f9-ace8527b052a",
+      "number": "00018",
+      "name": "サンプル学生 18",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "81114a59-01f4-4398-b72e-7a7f3115b2f9",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "3367e2b4-6609-4ea8-a1af-559ab7885bc7",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "cf4963e8-0b13-46e3-b394-db0efaa32be8",
+      "number": "00019",
+      "name": "サンプル学生 19",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b35bdd2c-a2e5-4f78-9fa9-2874574a3198",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "2255e5aa-e142-4523-9fe2-6fc084cb9eef",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "e30b6c0f-293c-4b26-88ab-0aa2279e5051",
+      "number": "00020",
+      "name": "サンプル学生 20",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "1a47eecc-8482-4baa-a5f7-c0d213058e7a",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "c1245af9-1c0e-47e9-b9f1-0ee0661365b7",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "bc438922-8a1e-494c-ac64-e6487dfd44bc",
+      "number": "00021",
+      "name": "サンプル学生 21",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "a669ece5-e2dc-4730-8695-620cd6aa0252",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "1e855a8e-f13a-4589-af63-d75939a99aa4",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "acf44d63-c962-4864-b0e7-a3b1c7b2f21e",
+      "number": "00022",
+      "name": "サンプル学生 22",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "9915622f-2663-4d75-a1c7-4448732d7da0",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "b24cba6c-49af-4815-bab6-1f59d6b50872",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8",
+      "number": "00023",
+      "name": "サンプル学生 23",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "9017f769-416f-4b03-8f68-2521998766d5",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "b105c156-ac4e-41c4-8fa6-1a047b5c6a82",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "c414c42c-e8f9-4c2a-87a1-e343c4db8db4",
+      "number": "00024",
+      "name": "サンプル学生 24",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b38343e7-59f4-47a8-9cea-9c6a9bfd7168",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "21c7b7c4-f4e0-4af5-9c6e-6720ee2a849f",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "0ea49565-a60d-48a4-9f79-2b30d4b15bb6",
+      "number": "00025",
+      "name": "サンプル学生 25",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "30b33a23-0e0c-4840-813f-42211e644be9",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "ef4daced-c81b-40d2-903a-a3966cb43bf9",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "40b519ac-2021-4e81-9585-a568a8e0c2fd",
+      "number": "00026",
+      "name": "サンプル学生 26",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "4cdd39d9-4a0e-42ee-ab43-7360cc5a0914",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "d8cf6fc2-b01a-4872-a149-6c56013400b4",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "cea92042-2a45-45d6-a3e3-9b19e87dcaff",
+      "number": "00027",
+      "name": "サンプル学生 27",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "85823c6f-f07d-4bd5-a9c3-25d1ec1962b2",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "88a35e77-970a-4c07-a6d1-30721368ad3f",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "44c2bc0e-f9a5-4542-974d-cc5b493c65e7",
+      "number": "00028",
+      "name": "サンプル学生 28",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "50135a93-0046-4d68-97d1-c809657054a4",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "23ac77e4-a49d-4cb3-8d51-a494de1af42b",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7",
+      "number": "00029",
+      "name": "サンプル学生 29",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "bf9616de-8e0d-44ce-95e0-c9f91992ba98",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "936434b9-31a8-4b22-a1d6-2da06df23306",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5",
+      "number": "00030",
+      "name": "サンプル学生 30",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b6fb9adb-93f3-4e2e-bf43-1bfe4906689e",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "6e6c9159-9448-4866-a48b-7d7c4a438549",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "75464403-fde9-4a18-96c3-11f1ed80822d",
+      "number": "２４０５４",
+      "name": "Thapa Sujan",
+      "kana": "タパスザン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "b5e5035d-1dd1-4295-be98-65b89aa55017",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "77fa4123-c1b2-47aa-a17e-cda7caebb67a",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "ba988612-a292-4efa-940a-6567c326cae8",
+          "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "012011a7-e095-4325-b7b0-762fef698709",
+          "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "32ab267d-2f8f-4f1e-b5d8-8a592d22e735",
+          "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "e90a6031-b9b3-410c-9088-96e8acb85b9e",
+      "number": "24060",
+      "name": "Mungrati　Sujan ",
+      "kana": "ムングラティスザン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "5a27e7c4-e655-449c-8cc5-464c5ac44a06",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "f80c91a6-496e-4a9a-8944-367d49131f84",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "ebf9ec06-63ae-4601-817a-553f38fbc0b8",
+          "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "dacba287-f46e-470d-96f6-1e7a8daf38da",
+          "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "5502347a-40e7-4373-8f4d-e790bfdc4f63",
+          "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "56781ca2-f837-4c85-b0ec-3e713d1c39ed",
+      "number": "２４０６１",
+      "name": "BK Sagar",
+      "kana": "ビケサガル",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "47d24d90-4a5e-4cd6-848a-3dc120b53598",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "c5a75f3d-b305-4e69-a1fc-07ccb6ab0ff3",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "33329aae-9600-43e6-8cac-a7e280a54525",
+          "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "6aefb56e-6efd-43ef-8ffb-7c416aba7035",
+          "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "3d2465ff-419f-4ba1-991c-a4992a6c8921",
+          "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "18f87ecb-9af2-4ebe-8e0d-f19108efbfac",
+      "number": "２４０４５",
+      "name": "Sharma Pushkar",
+      "kana": "サルマ　プスカル",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "fd96c62b-bf4c-4f93-834a-f73b8d7efff8",
+          "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "53527098-c834-406a-90d5-3953ef12e5f1",
+          "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "14ba5bd6-71d3-43ac-84d2-285211267c47",
+          "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "0b45f050-f011-481a-84cc-761aac4e88a9",
+          "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "b94d51eb-424a-4300-9d74-96f2cd894efd",
+          "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "name": "1A",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "code": "MATH01",
+      "name": "基礎数学Ⅰ",
+      "start": "2026-04-01",
+      "end": ""
+    },
+    {
+      "id": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+      "code": "Network",
+      "name": "ネットワーク",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+      "code": "ＩＴPassport",
+      "name": "ITパスポート",
+      "start": "2026-04-01",
+      "end": ""
+    },
+    {
+      "id": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+      "code": "System ",
+      "name": "システム開発",
+      "start": "2026-04-01",
+      "end": ""
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fe41c555-6714-4813-b51a-d50df41bca3a",
+      "date": "2026-09-01",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "bb84a369-c760-4257-8964-f3a88f32ac33",
+      "date": "2026-09-02",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "4907e96a-a7f4-4d61-9391-63efa2976366",
+      "date": "2026-09-03",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "e1665251-4cee-444f-809c-c7ede04f76cd",
+      "date": "2026-09-04",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "e02c5dda-00fb-4798-8afd-f259789d2d49",
+      "date": "2026-09-05",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "3c305b3c-deaa-469a-bd3d-f27224a487b7",
+      "date": "2026-09-06",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "d6279051-8aa4-44b1-8b15-b8cc1f720dc9",
+      "date": "2026-09-07",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "02c34920-044e-4a0b-8980-0b0ca7610106",
+      "date": "2026-09-08",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "d2842a73-5561-4819-8ab4-fc7bd0ad8744",
+      "date": "2026-09-09",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "cc553115-acf9-4fcc-aeaa-856edd0bd704",
+      "date": "2026-09-10",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    },
+    {
+      "id": "0e48c413-a52f-47ed-a13a-b4b0ecdd1133",
+      "date": "2026-12-01",
+      "period": "AM1",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+      "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+      "teacherId": "teacher",
+      "state": "held",
+      "className": "1A",
+      "subjectName": "基礎数学Ⅰ",
+      "teacherName": "教員（確認用）"
+    }
+  ],
+  "attendance": {
+    "fe41c555-6714-4813-b51a-d50df41bca3a": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "bb84a369-c760-4257-8964-f3a88f32ac33": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "4907e96a-a7f4-4d61-9391-63efa2976366": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "e1665251-4cee-444f-809c-c7ede04f76cd": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "e02c5dda-00fb-4798-8afd-f259789d2d49": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "3c305b3c-deaa-469a-bd3d-f27224a487b7": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "absent",
+          "minutes": null,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.817Z",
+      "updatedBy": "admin"
+    },
+    "d6279051-8aa4-44b1-8b15-b8cc1f720dc9": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "late",
+          "minutes": 5,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.818Z",
+      "updatedBy": "admin"
+    },
+    "02c34920-044e-4a0b-8980-0b0ca7610106": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "late",
+          "minutes": 5,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.818Z",
+      "updatedBy": "admin"
+    },
+    "d2842a73-5561-4819-8ab4-fc7bd0ad8744": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "late",
+          "minutes": 5,
+          "reason": ""
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.818Z",
+      "updatedBy": "admin"
+    },
+    "cc553115-acf9-4fcc-aeaa-856edd0bd704": {
+      "version": 1,
+      "records": {
+        "00c54798-9ffd-434f-99f5-8832e77ea576": {
+          "status": "excused",
+          "minutes": null,
+          "reason": "練習用の承認済み公休"
+        },
+        "0a50a0ec-599b-41cf-8496-583d5f0157b6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "9dd05e3e-c5f7-42ba-92e6-dea7b5b1917e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "194ac366-053a-4ff4-9f32-4bcb0db15ca2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "03d00035-711b-4e6b-8d71-91e36f19f053": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "d7a8aa66-e368-4f3b-b10d-6142090a724f": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "17d0739a-b031-4fc4-819a-9ca37b47bf3c": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "fb84244f-ada6-422f-8018-7ed555eaaaf0": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e5919a30-48b4-4c48-8192-c6d1273d07b7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e37d9338-3235-40ba-a735-4795101005db": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "58f2ea23-dffe-4796-a3d3-9f108b3e4393": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "802a7f2a-a9b0-4406-9ae3-85f88bf8cef9": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "da005f3d-65c3-4b83-911c-1fb16e120e07": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "668bb31d-c960-4aee-97ee-e226c0343c79": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f6629789-5b10-4555-b3f2-6da4aca1d6e4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c92f44ec-7d16-43ad-b036-6fca61f8f45a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "5f59713a-cc83-4d0d-924b-c1e7e01f3413": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "030e5fe8-ed90-42cc-b6f9-ace8527b052a": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cf4963e8-0b13-46e3-b394-db0efaa32be8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "e30b6c0f-293c-4b26-88ab-0aa2279e5051": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "bc438922-8a1e-494c-ac64-e6487dfd44bc": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "acf44d63-c962-4864-b0e7-a3b1c7b2f21e": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "4b7a3b6e-c602-4a49-958a-5f0c1d85a1f8": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "c414c42c-e8f9-4c2a-87a1-e343c4db8db4": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "0ea49565-a60d-48a4-9f79-2b30d4b15bb6": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "40b519ac-2021-4e81-9585-a568a8e0c2fd": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "cea92042-2a45-45d6-a3e3-9b19e87dcaff": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "44c2bc0e-f9a5-4542-974d-cc5b493c65e7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "f0542ef1-5fb3-4609-89b1-8a1c9b0c5fc7": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        },
+        "ffddf5c5-4e02-4c5f-b6da-196ba21b32d5": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-01T02:34:09.818Z",
+      "updatedBy": "admin"
+    }
+  },
+  "holidays": [
+    {
+      "id": "b2901eca-b922-4270-af9f-e8bd8c69a0ca",
+      "date": "2026-12-02",
+      "name": "Holiday",
+      "classId": "3d01c592-a000-45a1-b401-7d52eac8a781"
+    }
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [
+        "3d01c592-a000-45a1-b401-7d52eac8a781"
+      ],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "cb898500-3c10-4e0a-8267-787e97700de6",
+      "time": "2026-12-01T02:34:09.818Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "練習データ追加",
+      "target": "demo",
+      "before": null,
+      "after": {
+        "students": 30,
+        "lessons": 11
+      },
+      "reason": "管理者の明示操作"
+    },
+    {
+      "id": "8af6c20b-89bc-48c8-b024-d9af820515a7",
+      "time": "2026-12-01T02:44:07.175Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+      "before": null,
+      "after": {
+        "id": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+        "code": "Network",
+        "name": "ネットワーク",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "000791bc-6927-4876-9f1d-4403fa37c898",
+      "time": "2026-12-01T02:47:21.144Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+      "before": null,
+      "after": {
+        "id": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+        "code": "ＩＴPassport",
+        "name": "ITパスポート",
+        "start": "2026-04-01",
+        "end": ""
+      },
+      "reason": ""
+    },
+    {
+      "id": "d54b1c9f-26bf-41ae-a8d2-f64b33371544",
+      "time": "2026-12-01T02:49:06.022Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+      "before": null,
+      "after": {
+        "id": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+        "code": "System ",
+        "name": "システム開発",
+        "start": "2026-04-01",
+        "end": ""
+      },
+      "reason": ""
+    },
+    {
+      "id": "3034c3dc-52f5-4a8c-a381-887ef32a53ca",
+      "time": "2026-12-01T02:50:19.343Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "75464403-fde9-4a18-96c3-11f1ed80822d",
+      "before": null,
+      "after": {
+        "id": "75464403-fde9-4a18-96c3-11f1ed80822d",
+        "number": "２４０５４",
+        "name": "Thapa Sujan",
+        "kana": "タパスザン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "b5e5035d-1dd1-4295-be98-65b89aa55017",
+            "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "77fa4123-c1b2-47aa-a17e-cda7caebb67a",
+            "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "ba988612-a292-4efa-940a-6567c326cae8",
+            "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "012011a7-e095-4325-b7b0-762fef698709",
+            "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "32ab267d-2f8f-4f1e-b5d8-8a592d22e735",
+            "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "fd0a0d69-1567-493d-a740-93941173be02",
+      "time": "2026-12-01T02:50:44.450Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "e90a6031-b9b3-410c-9088-96e8acb85b9e",
+      "before": null,
+      "after": {
+        "id": "e90a6031-b9b3-410c-9088-96e8acb85b9e",
+        "number": "24060",
+        "name": "Mungrati　Sujan ",
+        "kana": "ムングラティスザン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "5a27e7c4-e655-449c-8cc5-464c5ac44a06",
+            "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "f80c91a6-496e-4a9a-8944-367d49131f84",
+            "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "ebf9ec06-63ae-4601-817a-553f38fbc0b8",
+            "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "dacba287-f46e-470d-96f6-1e7a8daf38da",
+            "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "5502347a-40e7-4373-8f4d-e790bfdc4f63",
+            "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "de75a749-25a9-4658-bdde-2fa9e8e761b9",
+      "time": "2026-12-01T02:51:17.962Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "56781ca2-f837-4c85-b0ec-3e713d1c39ed",
+      "before": null,
+      "after": {
+        "id": "56781ca2-f837-4c85-b0ec-3e713d1c39ed",
+        "number": "２４０６１",
+        "name": "BK Sagar",
+        "kana": "ビケサガル",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "47d24d90-4a5e-4cd6-848a-3dc120b53598",
+            "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "c5a75f3d-b305-4e69-a1fc-07ccb6ab0ff3",
+            "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "33329aae-9600-43e6-8cac-a7e280a54525",
+            "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "6aefb56e-6efd-43ef-8ffb-7c416aba7035",
+            "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "3d2465ff-419f-4ba1-991c-a4992a6c8921",
+            "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "bf880b41-2afd-42bc-869a-e55e2bc51b48",
+      "time": "2026-12-01T02:51:56.593Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "18f87ecb-9af2-4ebe-8e0d-f19108efbfac",
+      "before": null,
+      "after": {
+        "id": "18f87ecb-9af2-4ebe-8e0d-f19108efbfac",
+        "number": "２４０４５",
+        "name": "Sharma Pushkar",
+        "kana": "サルマ　プスカル",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "fd96c62b-bf4c-4f93-834a-f73b8d7efff8",
+            "classId": "3d01c592-a000-45a1-b401-7d52eac8a781",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "53527098-c834-406a-90d5-3953ef12e5f1",
+            "subjectId": "8a77940b-0d69-4a39-aeb5-b93020fb20c0",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "14ba5bd6-71d3-43ac-84d2-285211267c47",
+            "subjectId": "04e970ac-ada3-46ce-bd77-134f3ee06634",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "0b45f050-f011-481a-84cc-761aac4e88a9",
+            "subjectId": "f65a30ca-b5bc-4f81-ba41-37cf04115af1",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "b94d51eb-424a-4300-9d74-96f2cd894efd",
+            "subjectId": "a357c4af-bbd1-4dc8-b80b-9b3aab727f4a",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "32168354-5cc2-4554-a0cd-ffa9958592d0",
+      "time": "2026-12-01T03:00:31.830Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ holidays",
+      "target": "b2901eca-b922-4270-af9f-e8bd8c69a0ca",
+      "before": null,
+      "after": {
+        "id": "b2901eca-b922-4270-af9f-e8bd8c69a0ca",
+        "date": "2026-12-02",
+        "name": "Holiday",
+        "classId": "3d01c592-a000-45a1-b401-7d52eac8a781"
+      },
+      "reason": ""
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
